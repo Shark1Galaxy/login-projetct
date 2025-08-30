@@ -1,0 +1,85 @@
+@charset 'UTF-8';
+
+/*Versão Todas as medias*/
+
+/*Pesquisar sobre Typical Devices breakpoints
+--------------------------
+Pequenas Telas: até 600px
+Celular: 600px até 769px -- Ja feito
+Tablet: 769 px até 992px - 
+Desktop: 992px até 1200px
+TV: ATÉ 1200px
+*/
+:root{
+    --cor1: #0C59F2;
+    --cor2: #0C70F2;
+    }
+/*Tablaet*/ 
+@media screen and (min-width: 769px) and (max-width: 992px){
+    
+    body{
+        background-color: #e7ecf9;
+    }
+    section#login {
+        width: 80vw; /*Estudar mais sobre isso*/
+        height: 500px;
+    }
+    section > div#imagem {
+        float: right; /*Procurar saber sobre float*/
+        width: 40%;
+        height: 100%;
+    }
+    section > div#formulario {
+        float: left;  /*Estudar mais sobre isso*/
+        width: 60%;
+    }
+    div#formulario > h1 {
+    font-size: 2em;
+}
+div#formulario > p {
+    font-size: 1em;
+    text-align: justify;
+}
+}
+
+/*Para desktops e grandes telas 992 pra cima*/
+@media screen and (min-width: 992px) {
+    body{
+        background-color: #e7ecf9;
+    }
+    section#login{
+        width: 992px;
+        height: 600px;
+    }
+    section > div#imagem{
+    float: left;  /*Estudar mais sobre isso*/
+    width: 50%;
+    height: 100%;
+}
+section div#formulario {
+    float: right;  /*Estudar mais sobre isso*/
+    width: 50%; 
+    position: relative;
+    top: 20%;
+}
+div#formulario > h1 {
+    font-size: 2em;
+}
+div#formulario > p {
+    font-size: 0.8em;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+section input {
+    max-width: 80%;
+    margin: auto;
+    margin-top: 10px;
+}
+form > button[type=submit], form > a.button{
+    max-width: 80%;
+    margin: auto;
+    margin-top: 20px;
+}
+}

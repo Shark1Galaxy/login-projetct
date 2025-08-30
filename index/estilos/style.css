@@ -1,8 +1,7 @@
 @charset 'UTF-8';
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 
 *{
-    font-family: Arial, Helvetica, Cambria, Cochin, Georgia, Times, 'Times New Roman', sans-serif;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -16,56 +15,103 @@
     --background: #e7ecf9;
     --font-login: font-family: arial;
 }
-html,body{
+body {
     background-color: var(--background);
-    width: 100vw;
     height: 100vh;
-}
-main #imagem {
-    background-color: red;
+    width: 100vw;
 }
 main{
+    position: relative;  /*Aprender sobre concerteza*/
+    height: 100vh;
+    width: 100vw;
+}
+section#login{
+    position: absolute; /*Aprender sobre concerteza*/
     background-color: white;
-    width: 350pt;
-    height: 378pt;
-    border-radius: 20px;
-    position: absolute;
+    width: 250px;
+    height: 580px;
+    border-radius: 30px;
     top: 50%;
     left: 50%;
-    transform: translate(-50%,-50%);
-    max-width: 100%;
+    transform: translate(-50%,-50%);/*Aprender sobre*/ 
+    overflow: hidden; /*Tudo que tiver fora da bordar. ficara escondido. aprender mais depois sobre*/
+    box-shadow: 0px 0px 10px rgb(0,0,0,0.450);
+    transition: width 0.3s, height 0.3s; /*Aprender sobre*/
+    transition-timing-function: ease; /*Aprender sobre*/
+    
 }
-section h1 , p {
+section > div#imagem{
+    display: block;
+    background: var(--cor5) url(../background/background.png) no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 200px
+}
+section > div#formulario {
+    display: block;
+    padding: 10px;
+}
+div#formulario > h1 {
     text-align: center;
+    color: var(--cor2);
+}
+div#formulario > p {
+    font-size: 0.7em;
+    text-align: justify;
+    color: var(--cor3);
+}
+section input {
+    display: block;
+    margin-top: 10px;
     margin-bottom: 10px;
+width: 100%;
+  height: 45px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid lightgrey;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+  box-shadow: 0px 0px 20px -18px;
+  border-left-color: var(--cor1);
+   border-left-width: 15px;  
+
 }
-section h1 {
-    font-family: var(--font-login);
-}
-section p {
-    font-size: 0.5em;
-}
-section >form #login{
-    display: flex;
-    margin: auto;
-    margin-bottom: 20px;
-}
-section > form #name , #password{
-    width: 174.145pt;
-    height: 25pt;
-    margin-bottom: 20px;
-    background-color: rgb(231, 231, 231);
+
+form > button[type=submit]{
+    display: block;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: var(--cor1);
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    outline: none;
     border: none;
-    border-left: 5px solid #0C59F2;
-    padding-left: 12px;
 }
-section > form #login-always {
-    display: inline-flex;
-    justify-content: space-around;
+form > [type=submit]:hover { /*Procurar saber mais sobre*/
+    background-color: var(--cor2);
+    cursor: pointer;
+    border: 1px solid var(--cor1);
 }
-#container {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%,-50%);
+
+form > a.button {
+    display: block;
+    font-size: 1em;
+    margin-top: 5px;
+    width: 100%;
+    height: 40px;
+    border: 2px solid var(--cor1);
+    color: var(--cor3);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    text-align: center;
+    padding: 8px;
+    transition: all 0.3s ease;
+}
+form > a.button:hover {
+    background-color: var(--cor2);
+    color: white;
+    transition: all 0.3s ease;
 }
